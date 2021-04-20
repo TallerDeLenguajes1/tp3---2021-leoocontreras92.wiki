@@ -1,4 +1,4 @@
-##  ¿Qué es una wiki?¿Para que suele usarse? Investigue, cómo usar la wiki del GitHub.
+### ¿Qué es una wiki?¿Para que suele usarse? Investigue, cómo usar la wiki del GitHub.
 
 Una wiki es una sección incluida en los repositorios GitHub para alojar documentación sobre el proyecto que se este trabajando. A diferencia del README, el cual detalla vagamente lo que puede hacer el proyecto, en la wiki se puede explayarse mas sobre el funcionamiento del mismo, con que fines se creo, entre otras cosas.
 Si un repositorio es publico, las personas acceder, leer y agregar contenido a la wiki de ese repositorio. Si el repositorio es privado, solo las personas con permisos para acceder al repositorio podrán realizar estas tareas.
