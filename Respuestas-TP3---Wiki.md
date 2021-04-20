@@ -6,4 +6,5 @@ Si un repositorio es publico, las personas acceder, leer y agregar contenido a l
 Para utilizar la wiki en GitHub, debemos ingresar en el botón que dice wiki debajo del nombre de nuestro repositorio. Si nunca hemos utilizado la wiki, nos saldrá un botón para crear una pagina nueva.
 Una vez en la pagina nueva nos encontraremos con una casilla para agregar un titulo  y otra para agregar la el texto. También cuenta con varios botones para agregar títulos, enlaces, imágenes, modificar la fuente, entre otras cosas. Una vez terminamos de ingresar la información que deseamos, en la parte inferior guardamos la pagina.
 Las paginas de la wiki se pueden editar, una vez modificamos lo que necesitamos, podemos detallar en un pequeño cuadro de texto cual fue el cambio realizado.
-Es posible agregar o editar paginas wiki desde nuestra computadora (localmente). Podemos clonar las wiki en
+Es posible agregar o editar paginas wiki localmente. Podemos clonar la wiki en en nuestra computadora con el comando **$ git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git**.
+Una vez clonada la wiki se pueden crear archivos nuevos, editarlos, crear ramas. Todo hecho de manera local.
