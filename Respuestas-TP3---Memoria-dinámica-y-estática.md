@@ -1,0 +1,8 @@
+### Explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?
+
+La memoria estática es aquella que no es reservada por el programador, se crea en tiempo de compilación en forma de columna en el Stack de la memoria, colocando los procesos uno luego del otro y al momento de finalizar estos son quitados de a uno comenzando desde el ultimo en ingresar a la memoria. La memoria dinámica debe ser reservada por el programador, se almacena de forma continua en el Heap de la memoria en tiempo de ejecución. A diferencia de la memoria estática, esta no se libera de forma continua, sino que el programador al liberar una sección puede dejar huecos los cuales pueden ser o no rellenados por nuevos procesos.
+
+* Memoria Estática: Es de acceso rápido. La asignación de esta memoria ocurre en tiempo de compilación. La información se almacena de forma secuencial. El tamaño de las variables deben ser conocidas al compilar. La memoria es liberada automáticamente.
+* Memoria Estática: Es de acceso mas lento. La asignación de esta memoria ocurre en tiempo de ejecución. La información es almacenada de manera aleatoria. No es necesario que el tamaño de las variables sean conocidas al momento de compilar. El programador debe liberar esta memoria.
+
+Es conveniente utilizar la memoria estática siempre y cuando se conozca el dimensión de lo que se quiere almacenar, en caso contrario es conveniente utilizar la memoria dinámica.
